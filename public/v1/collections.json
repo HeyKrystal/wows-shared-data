@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-09T12:57:19.579Z",
+  "updatedAt": "2026-12-03T10:12:12.186Z",
   "collections": [
     {
       "id": 4254047152,
@@ -224,6 +224,13 @@
       "size": 4,
       "duplicateRate": 1,
       "image": "https://wows-gloss-icons.wgcdn.co/icons/collections/album_icons/small/collection_token_PCZA046_Hunt_Bismarck_8a41a0b979c0023033e5d531b6db54121c452ca9b32408745895a017f519e368.png"
+    },
+    {
+      "id": 4241464240,
+      "name": "Prince of Denmark Strait",
+      "size": 4,
+      "duplicateRate": 1,
+      "image": "https://wows-gloss-icons.wgcdn.co/icons/collections/album_icons/small/collection_token_PCZA051_Naval_Legacy_Prince_Wales_badb8cdfa37d790a7d8ad51a7efb55dff62285bbb2356cd88b46a43831c109fd.png"
     },
     {
       "id": 4243561392,

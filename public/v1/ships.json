@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-04T16:16:49.717Z",
+  "updatedAt": "2026-12-03T10:12:12.186Z",
   "ships": [
     {
       "id": "4188977104",
@@ -11685,7 +11685,7 @@
       },
       "ratings": {
         "survivability": 51,
-        "artillery": 75,
+        "artillery": 76,
         "torpedoes": 0,
         "antiAircraft": 61,
         "maneuverability": 48,
@@ -16485,7 +16485,7 @@
       },
       "ratings": {
         "survivability": 60,
-        "artillery": 80,
+        "artillery": 81,
         "torpedoes": 0,
         "antiAircraft": 62,
         "maneuverability": 48,
@@ -16725,7 +16725,7 @@
           "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Cruiser/elite_127b2a5f66ce04425e45721020a88ed6d6cad202e186f39577cbcd91dd205fe3.png"
         }
       },
-      "premium": false,
+      "premium": true,
       "special": false,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PASC717_24d0bc4230c832744820cf253df19f5fefacaec84794c6efa4476b24d22583ff.png",
@@ -20175,7 +20175,7 @@
           "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/AirCarrier/elite_8c5dbbe68e07b0a72c57a04a3d98baadc528f058be3a2e7b198fabeb07172330.png"
         }
       },
-      "premium": false,
+      "premium": true,
       "special": false,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PJSA718_4656eaf19dd29eb0bf95ff3313ad20f6e42e666bcf5332476e394b78c3a63b10.png",
@@ -24503,6 +24503,56 @@
       }
     },
     {
+      "id": "3521034224",
+      "name": "Houston",
+      "description": "One of the so-called \"treaty cruisers\" of the Northampton class. She had a remarkable career during the interwar period, hosting the U.S. President on several occasions. At the beginning of the Pacific War, USS Houston served as the flagship of the Asiatic Fleet. The cruiser fought alongside British, Dutch, and Australian ships during the Japanese invasion of the Dutch East Indies. She met her fate in a fierce fight against overwhelming enemy forces during the Battle of the Sunda Strait on the night of March 1, 1942.",
+      "tier": 8,
+      "nation": {
+        "id": "usa",
+        "label": "U.S.A.",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/usa.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Cruiser",
+        "label": "Cruiser",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Cruiser/standard_44b68c918edc534e1367cb6512e9e8cc4d28aa54d237db820f1bbba867266742.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Cruiser/premium_1114542bcd311c388080eea3a4d54a7ea6fdc8706b019fcbf16ace9951f3a000.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Cruiser/elite_127b2a5f66ce04425e45721020a88ed6d6cad202e186f39577cbcd91dd205fe3.png"
+        }
+      },
+      "premium": false,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PASC738_be0d2e050b11d8ee049fc08e6c3a5f7cd948306f94277e61ccd1f8fc46a14151.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PASC738_a5861a623881180828007bba916c80b9a05ef63e2b3299836abb388bb8e851a7.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PASC738_da1887ac671c93216a275fe305f9be3cce83c402f6814c284efbecb62d1c0a69.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PASC738_ce91c109ceae4d152bd11e601afa9f269206944d3cb2d20c3ffc6be238fe7c93.png"
+      },
+      "ratings": {
+        "survivability": 47,
+        "artillery": 79,
+        "torpedoes": 0,
+        "antiAircraft": 46,
+        "maneuverability": 55,
+        "concealment": 60,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 33900,
+        "maxSpeed": 32.5,
+        "turningRadius": 660,
+        "rudderShiftTime": 7.5,
+        "surfaceDetectability": 12,
+        "airDetectability": 6.1,
+        "mainBatteryRange": 15.8
+      }
+    },
+    {
       "id": "3552458448",
       "name": "HSF Harekaze",
       "description": "Kagerō-class training ship of the Yokosuka Girls' Marine High School. She is operated by the protagonist of the High School Fleet anime—Akeno Misaki. In the anime, the ship has experimental modules installed that allow her to travel at higher speeds than her sister ships at the cost of stability, and her crew complement has been reduced thanks to automation, allowing a single class of 30 students to operate the ship. From the series \"High School Fleet\".",
@@ -24736,7 +24786,7 @@
       "ratings": {
         "survivability": 48,
         "artillery": 51,
-        "torpedoes": 18,
+        "torpedoes": 21,
         "antiAircraft": 69,
         "maneuverability": 52,
         "concealment": 53,
@@ -25953,6 +26003,56 @@
       }
     },
     {
+      "id": "3332323280",
+      "name": "Lodestar",
+      "description": "Through the icy waters, the ship and her brave crew make their way to a remote ice station, bearing gifts for those who await the New Year so far from home. It is no ordinary voyage: in the heart of winter, every parcel carries a promise of the season's wonder. Yet the pack ice closes around Lodestar, and the gifts she carries may not arrive before the holiday dawns over the station. Unwilling to surrender to the frozen sea, the ship's captain and his faithful husky friend step ashore and set out across the snowbound wilderness. However harsh the journey, they are resolved to deliver miracles on time.",
+      "tier": 8,
+      "nation": {
+        "id": "uk",
+        "label": "U.K.",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/uk.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": true,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PBSB918_37a33e02d6d90086d0815395118968d0e616335416a4180942848845478aa447.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PBSB918_c5c1d08b22ef386edf038395a2fe3ebe1e5dafd1640b33645291fa33515fef6b.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PBSB918_41d3477c79e036cd00525007e3289ff36c2268cbff2207f6768cd8ff437a2b95.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PBSB918_d54cc0f778a30ed11973ed2053916d111441ddb8f3f5add4ccdc488a4bfcaf2d.png"
+      },
+      "ratings": {
+        "survivability": 88,
+        "artillery": 91,
+        "torpedoes": 0,
+        "antiAircraft": 76,
+        "maneuverability": 46,
+        "concealment": 36,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 71700,
+        "maxSpeed": 30,
+        "turningRadius": 850,
+        "rudderShiftTime": 9.7,
+        "surfaceDetectability": 15.6,
+        "airDetectability": 10,
+        "mainBatteryRange": 20
+      }
+    },
+    {
       "id": "3762173136",
       "name": "Loyang",
       "description": "USS Benson, the lead ship of her class, was built at the Fore River Shipyard. In 1940 and 1941, she served in so-called Neutrality Patrols. Once the U.S. entered World War II, USS Benson escorted convoys in the North Atlantic and the Mediterranean and supported the landings of the Allied forces in Italy. In 1945, the ship was transferred to the Pacific, where she escorted American aircraft carriers during operations against Midway Atoll. For her service during the war, she was awarded four battle stars. In 1954, she was handed over to the Republic of China, where she was renamed Loyang.",
@@ -26130,8 +26230,8 @@
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PGSC598_c5e2ae99cf2c43196ebb94e561775df9e30bf6f87af51f668ecf9f22b891f8e5.png",
         "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PGSC598_7bfe7f7aa5f4bc52b092d4fa9fff5f9720f7bd195e25f361bae81f3e735fceae.png",
-        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PGSC598_6521ee9316c6accb000374382f300c79997b5dcc760333ac8acf0f136592deca.png",
-        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PGSC598_8de804e0325bbfba4e71ea0d4d69c3ea85508f73c828d88ea49ec8bb647af58c.png"
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PGSC598_d97ee91a4932932b7a77fa079e97dd1136893dccc20d6024859962ed188ec915.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PGSC598_e4958ae672cef5b06f7c3a58e8db02924cefac02317b5ec4b0779708b7c8c2f7.png"
       },
       "ratings": {
         "survivability": 56,
@@ -26200,6 +26300,56 @@
         "surfaceDetectability": 14.4,
         "airDetectability": 10,
         "mainBatteryRange": 18.3
+      }
+    },
+    {
+      "id": "3542037840",
+      "name": "Marechal Deodoro",
+      "description": "A fast battleship that could have been built in France in the second half of the 1940s using a pre-war design. As completing the ship would have placed a significant financial burden on post-war France, she could have been sold to Brazil, which was seeking to modernize and strengthen its navy in the early 1950s. Had the ship been completed, Brazil might have requested modifications to enhance her anti-aircraft capabilities.",
+      "tier": 8,
+      "nation": {
+        "id": "pan_america",
+        "label": "Pan-America",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/pan_america.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": false,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PVSB718_447f2fe2266c05d9b103bab1ce61e60d398676e73b2a39ad29a26cade87cd543.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PVSB718_87f80e892a47d607a8f377e4fec7bc17b8f1fe669ba2c8e30a679f4e19ea67f9.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PVSB718_47cca7d41233a2131377b1ab932a4a94e26f280f1cc82737e6f163ddb7fc7c72.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PVSB718_1a3615d00f8ad0c133ec7d91796dc9ad332c1a192e884da30711c2d9614237b4.png"
+      },
+      "ratings": {
+        "survivability": 92,
+        "artillery": 85,
+        "torpedoes": 0,
+        "antiAircraft": 65,
+        "maneuverability": 47,
+        "concealment": 35,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 75400,
+        "maxSpeed": 33.5,
+        "turningRadius": 930,
+        "rudderShiftTime": 17.4,
+        "surfaceDetectability": 15.7,
+        "airDetectability": 10,
+        "mainBatteryRange": 19.1
       }
     },
     {
@@ -26850,6 +27000,56 @@
         "surfaceDetectability": 11.7,
         "airDetectability": 7.6,
         "mainBatteryRange": 15.7
+      }
+    },
+    {
+      "id": "3321837392",
+      "name": "Nuit Polaire",
+      "description": "Nuit Polaire, now moored in the harbor, brought researchers and supplies to the remote ice station months earlier. As the New Year draws near, her deck has become a small island of warmth amid the ice. Garlands shine along the railings, a decorated fir tree stands beneath the winter sky, and familiar festive songs drift across the quiet harbor. Everything is almost ready, but one thing remains to complete the celebration. With hopeful hearts, the researchers await Lodestar's arrival, bearing gifts and greetings from afar.",
+      "tier": 8,
+      "nation": {
+        "id": "france",
+        "label": "France",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/france.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": true,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PFSB928_4266f15fec96f4147e01b7b6667c891aed33aa6bd20df597212979db8f18db67.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PFSB928_77beeb2b1433d07d0a4eeb6ee52822344d098272e586fd92a68d2132e48feace.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PFSB928_5c762b4cf590c81e0f03d52732183bdaa365ec0afe3e34a298468f578e4f5e56.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PFSB928_a81fc61d0ce1106d3b5bdf8b5da4c9e43d445cb4af1c649aae6f208f7b5670dc.png"
+      },
+      "ratings": {
+        "survivability": 79,
+        "artillery": 87,
+        "torpedoes": 0,
+        "antiAircraft": 63,
+        "maneuverability": 46,
+        "concealment": 33,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 63200,
+        "maxSpeed": 32,
+        "turningRadius": 850,
+        "rudderShiftTime": 15.3,
+        "surfaceDetectability": 16.2,
+        "airDetectability": 10,
+        "mainBatteryRange": 23.8
       }
     },
     {
@@ -27585,7 +27785,7 @@
       },
       "ratings": {
         "survivability": 71,
-        "artillery": 81,
+        "artillery": 83,
         "torpedoes": 0,
         "antiAircraft": 66,
         "maneuverability": 48,
@@ -29450,6 +29650,56 @@
         "surfaceDetectability": 14.8,
         "airDetectability": 10,
         "mainBatteryRange": 18.5
+      }
+    },
+    {
+      "id": "3342809040",
+      "name": "Tywysog Cymru",
+      "description": "The second ship of the King George V class, Prince of Wales, saw action in major naval battles despite her short active service life. During the Battle of the Denmark Strait in May 1941, a hit from her main battery forced German battleship Bismarck to abandon her Atlantic raid. Later the same year, Prince of Wales and HMS Repulse were deployed to the Pacific, where both ships were sunk by Japanese aircraft during a massive air raid on December 10, 1941.",
+      "tier": 8,
+      "nation": {
+        "id": "uk",
+        "label": "U.K.",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/uk.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": true,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PBSB908_5d571fdaf29d3dc89c255428fe1b4a18728144f5ec0401cf626fba71c8d18545.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PBSB908_8b61a2b0cf4b89ef6f7d36ca6d7279016942bbe2a3f1fb902133da09ad52e857.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PBSB908_5433f042c8ebc0575b964877108c02fb5a72f6c5759ed176e9427b5688852752.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PBSB908_21d996cb34401fca213cb2eef899d37eabdef3b899bda1526fcdff4c7f593ef5.png"
+      },
+      "ratings": {
+        "survivability": 76,
+        "artillery": 87,
+        "torpedoes": 0,
+        "antiAircraft": 57,
+        "maneuverability": 39,
+        "concealment": 40,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 60400,
+        "maxSpeed": 28,
+        "turningRadius": 790,
+        "rudderShiftTime": 15,
+        "surfaceDetectability": 14.6,
+        "airDetectability": 10,
+        "mainBatteryRange": 17.1
       }
     },
     {
@@ -32885,7 +33135,7 @@
       },
       "ratings": {
         "survivability": 91,
-        "artillery": 83,
+        "artillery": 85,
         "torpedoes": 0,
         "antiAircraft": 80,
         "maneuverability": 47,
@@ -36475,7 +36725,7 @@
           "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Cruiser/elite_127b2a5f66ce04425e45721020a88ed6d6cad202e186f39577cbcd91dd205fe3.png"
         }
       },
-      "premium": false,
+      "premium": true,
       "special": false,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PJSC769_97643fc3c8fc5a87b846463a99470d945a67b10f25bdf69db4aa7a005b5c5346.png",
@@ -38600,6 +38850,56 @@
         "surfaceDetectability": 14.5,
         "airDetectability": 10,
         "mainBatteryRange": 23.9
+      }
+    },
+    {
+      "id": "3530437936",
+      "name": "Viking",
+      "description": "A small light cruiser designed in the United Kingdom for Norway around 1933 (Vickers Design 1054). Changes to the design, such as a more powerful propulsion plant and enhanced anti-aircraft armament, could have been made during the ship's construction. With a displacement of 3,000 tons and speed exceeding 30 knots, the ship could have served as a large artillery destroyer or a flotilla leader.",
+      "tier": 9,
+      "nation": {
+        "id": "europe",
+        "label": "Europe",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/europe.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Destroyer",
+        "label": "Destroyer",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Destroyer/standard_357acc9fc0e2f7d98f047c99edffad359a8c45f2093024400fef2b9abbaf3a59.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Destroyer/premium_9ffc494df739f989c98f2dd3a4e40887299a30d3dfd5b146e85d7ddd08f63744.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Destroyer/elite_d4fa1bfbf1f8ca4c5a9ae5e92ccfd4ba66369d93b4e6e3f3880551059cecda22.png"
+        }
+      },
+      "premium": false,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PWSD729_51f09e717aaa02b710f6c34026b3bc78e0eb0e78b4e6c45daa42380bc400f78f.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PWSD729_68fbc94247e5fb59b3e5d10a790b99fe2d99414f0805702e10d361a4afef0f0a.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PWSD729_1cb3b2c5db79ac9722eb324c48598f3e4085bd2cd125abf427410839e8dfdc62.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PWSD729_c0d9e8e35c3145dbcf4a1eacab2c1c2d324e25b9291b7584967a7258aa3ece81.png"
+      },
+      "ratings": {
+        "survivability": 33,
+        "artillery": 65,
+        "torpedoes": 0,
+        "antiAircraft": 28,
+        "maneuverability": 61,
+        "concealment": 84,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 19100,
+        "maxSpeed": 34,
+        "turningRadius": 610,
+        "rudderShiftTime": 5,
+        "surfaceDetectability": 8.3,
+        "airDetectability": 3.4,
+        "mainBatteryRange": 13
       }
     },
     {
@@ -42853,6 +43153,56 @@
       }
     },
     {
+      "id": "3550426544",
+      "name": "Glorioso",
+      "description": "A battleship design that could have been developed in Italy for Spain under the Spanish shipbuilding program approved in 1939. Ties between the two powers in the field of shipbuilding were quite strong at that time, and Italy was regarded as Spain's primary partner in ship construction. Due to limited resources, the construction of the battleship in Spain would likely have dragged on for years. In such a case, the ship might have been completed by the late 1950s and only with the involvement of a new partner, such as Great Britain.",
+      "tier": 10,
+      "nation": {
+        "id": "spain",
+        "label": "Spain",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/spain.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": false,
+      "special": false,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PSSB710_343b5ef0fadf1d3ce45545df548e57211c2a5d2bd79cb10ba9d5c3d672082b3b.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PSSB710_207fc0f5ed8b1de63a55bf5b3949e797a0de4173ec192d94d5efa31e73a316c8.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PSSB710_29bb330f2afb9c07209f23032f8a3efabcfb628de11ec206c9e161cfff3bfcc4.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PSSB710_8adde0f3dfa350c661738002b01c48cd180b18981716278b912cfca8a9a92e60.png"
+      },
+      "ratings": {
+        "survivability": 96,
+        "artillery": 91,
+        "torpedoes": 0,
+        "antiAircraft": 71,
+        "maneuverability": 41,
+        "concealment": 36,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 75900,
+        "maxSpeed": 29.5,
+        "turningRadius": 910,
+        "rudderShiftTime": 14.4,
+        "surfaceDetectability": 15.4,
+        "airDetectability": 10,
+        "mainBatteryRange": 25.7
+      }
+    },
+    {
       "id": "4074682320",
       "name": "Goliath",
       "description": "After the failure of the second London Naval Treaty, the British Admiralty again engaged in designing heavy cruisers in the face of the fact that the Germans and Japanese were building ships of this class that went beyond the agreements of the Washington Treaty. In 1938, a project of a ship with a displacement of 20,000 tons and armed with nine or twelve 203–234 mm guns was presented. The ship was deemed too expensive, and the project was shelved.",
@@ -43935,7 +44285,7 @@
       },
       "ratings": {
         "survivability": 100,
-        "artillery": 90,
+        "artillery": 92,
         "torpedoes": 0,
         "antiAircraft": 82,
         "maneuverability": 40,
@@ -44526,7 +44876,7 @@
         }
       },
       "premium": false,
-      "special": false,
+      "special": true,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PFSC720_5a49098eb8649699f4e8b2dc16ef7fd23cf252b19c8cb2d27d3c4f4ca198b0fb.png",
         "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PFSC720_4d53dc5dd0002cd475146a2c4d638bcdb31512e9d364d6fc6f30e62c83c831e3.png",
@@ -45535,7 +45885,7 @@
       },
       "ratings": {
         "survivability": 100,
-        "artillery": 86,
+        "artillery": 88,
         "torpedoes": 0,
         "antiAircraft": 89,
         "maneuverability": 50,
@@ -45576,7 +45926,7 @@
         }
       },
       "premium": false,
-      "special": false,
+      "special": true,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PASB740_9acea44863b59f4e6331dc52fb5c04d74c33f2237fe3ff5bfcc995dd268e7625.png",
         "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PASB740_7a730431592218e46536ef5c1f0eaa25d79a35c91c0d39cf5dcb2ff76ef512eb.png",
@@ -45585,7 +45935,57 @@
       },
       "ratings": {
         "survivability": 100,
-        "artillery": 89,
+        "artillery": 88,
+        "torpedoes": 0,
+        "antiAircraft": 89,
+        "maneuverability": 51,
+        "concealment": 34,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 81100,
+        "maxSpeed": 35.2,
+        "turningRadius": 920,
+        "rudderShiftTime": 17.2,
+        "surfaceDetectability": 15.9,
+        "airDetectability": 10,
+        "mainBatteryRange": 23.4
+      }
+    },
+    {
+      "id": "3298768880",
+      "name": "New Jersey BF",
+      "description": "The second of four Iowa-class battleships completed by the United States. Commissioned in 1943, New Jersey joined the Pacific Fleet the following year, conducting shore bombardments and screening aircraft carriers. New Jersey remained in combat through the end of World War II and later returned to service for the Korean War, the Vietnam War, and further operations during the 1980s. After her final decommissioning, she was preserved as a museum ship in Camden, New Jersey.",
+      "tier": 10,
+      "nation": {
+        "id": "usa",
+        "label": "U.S.A.",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/usa.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": false,
+      "special": true,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PASB950_9acea44863b59f4e6331dc52fb5c04d74c33f2237fe3ff5bfcc995dd268e7625.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PASB950_98893da3e14dd00319cd19c58a757bf193c008a335573187e09dea9267a62eee.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PASB950_debd97df73717c14cb17d0433434525ea01bca38a23d86747be15f93c5b1a83f.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PASB950_f8b658340f481045a6f8a5c3ea02005875b1d306e954ac4a5633776d66432f7d.png"
+      },
+      "ratings": {
+        "survivability": 100,
+        "artillery": 88,
         "torpedoes": 0,
         "antiAircraft": 89,
         "maneuverability": 51,
@@ -46876,12 +47276,62 @@
         }
       },
       "premium": false,
-      "special": false,
+      "special": true,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PRSB720_41f96c13521605d8ca4f9deeb76d2d9e131de56f3319b68297abd5d2da75b80e.png",
         "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PRSB720_ca8e027670d9d6d5733be59060d693c15e6226093c4b1df717cbe7ca63dc775a.png",
         "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PRSB720_b71507e9b300fa1308ff65129ddb96f2d8e60e31f1c02e6dd70b2b246598057d.png",
         "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PRSB720_b9c64ba58bcfeccc59b9d8fe52b9c7a2de2a279aeb36f676d650291fba0c4d87.png"
+      },
+      "ratings": {
+        "survivability": 100,
+        "artillery": 86,
+        "torpedoes": 0,
+        "antiAircraft": 81,
+        "maneuverability": 32,
+        "concealment": 26,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 104500,
+        "maxSpeed": 29,
+        "turningRadius": 1090,
+        "rudderShiftTime": 21.8,
+        "surfaceDetectability": 17.7,
+        "airDetectability": 10,
+        "mainBatteryRange": 22.3
+      }
+    },
+    {
+      "id": "3340711376",
+      "name": "Rodina Golden",
+      "description": "A battleship of Project 23bis developed in 1939 to address deficiencies revealed in the Sovetsky Soyuz-class and intended to be used in the next series of battleships. The project provided for the redesign of the defense systems, including armor and torpedo protection, and strengthening the anti-aircraft armament. The use of a four-turret armament configuration was also considered, but it was deemed unviable due to its excessively large displacement. Eventually, not a single ship of Project 23bis was ever laid down.",
+      "tier": 10,
+      "nation": {
+        "id": "ussr",
+        "label": "U.S.S.R.",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/ussr.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": false,
+      "special": true,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PRSB910_41f96c13521605d8ca4f9deeb76d2d9e131de56f3319b68297abd5d2da75b80e.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PRSB910_ecbc379dd140457b36156ea289687f72656b83ba493b990ffdd8f18fe5467a30.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PRSB910_28874a1b12f359a91a51e5c053a056e27da56822cb75cd598e6eefb37a9490ef.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PRSB910_e47a2f28b0423c75333619a26ae954594eadd4a0709d7062950e85784800c887.png"
       },
       "ratings": {
         "survivability": 100,
@@ -47903,6 +48353,56 @@
       }
     },
     {
+      "id": "3340646384",
+      "name": "Somers Golden",
+      "description": "Somers-class lead destroyers were not equipped with a torpedo-reloading system, which made it possible to deploy three torpedo launchers positioned along the centerline. The main guns weren't dual-purpose either. During World War II, USS Somers served in the Atlantic, where she conducted patrol and escort missions. The destroyer also participated in the landings in Normandy and southern France. Over the course of World War II, the ship was awarded two battle stars.",
+      "tier": 10,
+      "nation": {
+        "id": "usa",
+        "label": "U.S.A.",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/usa.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Destroyer",
+        "label": "Destroyer",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Destroyer/standard_357acc9fc0e2f7d98f047c99edffad359a8c45f2093024400fef2b9abbaf3a59.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Destroyer/premium_9ffc494df739f989c98f2dd3a4e40887299a30d3dfd5b146e85d7ddd08f63744.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Destroyer/elite_d4fa1bfbf1f8ca4c5a9ae5e92ccfd4ba66369d93b4e6e3f3880551059cecda22.png"
+        }
+      },
+      "premium": false,
+      "special": true,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PASD910_bbbcaf7b166b727e0cc621750f5770a2916294d38c432c1ec346b27f1d29d2af.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PASD910_5ae285bce2f978c5f056c2cd9634dc19d0f0a73583f9a3aab94d776179f5a878.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PASD910_5cbc9b1c5759e3e9148768b59a5585a1c79ab750e5c0fc4d576cb749de09a9b8.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PASD910_13a4dd5cb2b4967d900751e2d208c4ad439127fd47ee888bf302ef6f58cefbc1.png"
+      },
+      "ratings": {
+        "survivability": 33,
+        "artillery": 55,
+        "torpedoes": 46,
+        "antiAircraft": 16,
+        "maneuverability": 71,
+        "concealment": 90,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 17300,
+        "maxSpeed": 38.6,
+        "turningRadius": 620,
+        "rudderShiftTime": 3.9,
+        "surfaceDetectability": 7.2,
+        "airDetectability": 3.1,
+        "mainBatteryRange": 11.7
+      }
+    },
+    {
       "id": "4074715088",
       "name": "St. Vincent",
       "description": "In November 1920, the further development of the battlecruiser project was presented—project I3. It fundamentally differed from its predecessors: The main armament was concentrated at the bow of the ship, and the propulsion unit was moved to the stern. This allowed the magazines to be placed in the widest part. The ship was faster than her predecessors; however, the displacement and size of the ship didn't suit the Admiralty, so the project was sent back to the drawing board.",
@@ -48426,12 +48926,62 @@
         }
       },
       "premium": false,
-      "special": false,
+      "special": true,
       "images": {
         "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PJSB730_6299be5ac4cc01802272329155376b7f5aefcccdea11b922b29c6cf37f01d6c6.png",
         "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PJSB730_d3506ad3501bc4ff91ec9f1d54a4e770ba2bc8ff862fd19193a816c05dedbe08.png",
         "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PJSB730_cc8927fdecebe2c8c73755b46de376b7e33075e70eb4e60ccb17139eb3aaf6bd.png",
         "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PJSB730_f942c03b421ff1c1d2c264b821cb2aa675516e0eb1b28efc641ff6ab2a383cb8.png"
+      },
+      "ratings": {
+        "survivability": 87,
+        "artillery": 87,
+        "torpedoes": 35,
+        "antiAircraft": 69,
+        "maneuverability": 40,
+        "concealment": 38,
+        "aircraft": 0
+      },
+      "stats": {
+        "hitPoints": 68300,
+        "maxSpeed": 29.5,
+        "turningRadius": 880,
+        "rudderShiftTime": 15.9,
+        "surfaceDetectability": 15.1,
+        "airDetectability": 10,
+        "mainBatteryRange": 21.7
+      }
+    },
+    {
+      "id": "3340711632",
+      "name": "Tōgasa Golden",
+      "description": "A battlecruiser armed with 310 mm and 100 mm gun mounts originally intended for the B-65 super cruiser design of 1941. The ship herself, designed in the late 1910s, could have been built as part of the famous 8-8 Program and modernized two decades later, with her armament replaced by more modern artillery systems that were then in the design stage.",
+      "tier": 10,
+      "nation": {
+        "id": "japan",
+        "label": "Japan",
+        "images": {
+          "tiny": "https://heykrystal.github.io/wows-shared-data/public/assets/wargaming/nations/icons/japan.png",
+          "small": null,
+          "default": null
+        }
+      },
+      "type": {
+        "id": "Battleship",
+        "label": "Battleship",
+        "images": {
+          "default": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/standard_1468cf2ed1dc129ec4db4d9d18306bd06abb0d6b08c805dc94fe23ce6187c119.png",
+          "premium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/premium_1d0cabf1997104fd727039ab9c09819260343ab3a9e862f361434d7f42270eb3.png",
+          "special": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/types/Battleship/elite_9fe36e82e214ad6f8dcc305bf8d10d3d0fe35c64628611d9a39f3af01382a567.png"
+        }
+      },
+      "premium": false,
+      "special": true,
+      "images": {
+        "contour": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/contour/PJSB910_6299be5ac4cc01802272329155376b7f5aefcccdea11b922b29c6cf37f01d6c6.png",
+        "small": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/small/PJSB910_6d893a4bf6af4d62c7d3a7d6a6bacfb7bdbc685594e98f480fbfb97def2ec76f.png",
+        "medium": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/medium/PJSB910_003802614bbbcf7a9c109eaf9fe42d13c69cd05ca68e7185f6b1db89e1885d5e.png",
+        "large": "https://wows-gloss-icons.wgcdn.co/icons/vehicle/large/PJSB910_07a0f122ac99847c73e614542265b726aa2e31eecf4ec1187a6ddea7a45b0d47.png"
       },
       "ratings": {
         "survivability": 87,
